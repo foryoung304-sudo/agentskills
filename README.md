@@ -10,12 +10,6 @@ npx skills add https://github.com/foryoung304-sudo/agentskills --skill design-re
 
 ## Included
 
-- `design-reference-and-motion/` — reference-driven visual design and motion.
+- `design-reference-and-motion/SKILL.md` — reference-driven visual design and motion.
 
-The complete original reference pack is stored in `design-reference-and-motion/reference-bundle.zip.b64.part-*` because GitHub's text-file connector cannot upload binary ZIP files directly. Restore the original Markdown reference files before using the links in `SKILL.md`:
-
-```bash
-bash design-reference-and-motion/restore-references.sh
-```
-
-This restores the 10 brand analyses, design-resource index, and motion/recap guide under `design-reference-and-motion/references/`.
+The original reference archive contains 10 brand analyses, a design-resource index, and a motion/recap guide. Those supporting files have **not yet been migrated** into this repository; do not assume the linked `references/*.md` files are available until they are added.
