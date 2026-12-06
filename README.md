@@ -10,6 +10,6 @@ npx skills add https://github.com/foryoung304-sudo/agentskills --skill design-re
 
 ## Included
 
-- `design-reference-and-motion/SKILL.md` — reference-driven visual design and motion.
-
-The original reference archive contains 10 brand analyses, a design-resource index, and a motion/recap guide. Those supporting files have **not yet been migrated** into this repository; do not assume the linked `references/*.md` files are available until they are added.
+- `design-reference-and-motion/` — reference-driven visual design and motion (scoped to brand-reference reuse, PPT/presentations, information-bearing commercial posters & social graphics, annual recaps, and short videos; yields original web/app UI to `frontend-design`, art-object posters to `canvas-design`, and theme rules to named game-UI theme skills such as `ui-astroon`).
+  - `SKILL.md` — main workflow and routing priority rules.
+  - `references/` — complete 12-file reference pack (10 brand analyses: Apple, Linear, Claude, Spotify, Stripe, Ferrari, Airbnb, NVIDIA, Cursor, Starbucks; plus `design-resources.md` and `motion-and-recap.md`).

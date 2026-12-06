@@ -1,12 +1,20 @@
 ---
 name: design-reference-and-motion
-description: Reference-driven visual design and motion for websites, app and game UI, presentations, posters, social graphics, annual recaps and short videos. Use for visual creation, redesign, animation, art direction, or requests to avoid generic AI aesthetics. Establish a design system from suitable references, produce the requested artifact, and inspect the rendered result before delivery.
+description: Reference-driven visual design and motion for brand-reference reuse (Apple, Linear, Claude, Spotify, Stripe, Ferrari, Airbnb, NVIDIA, Cursor, Starbucks), presentations/PPT slides, information-bearing commercial posters, social graphics, annual recaps, and short videos. Establish a design system from suitable references, produce the requested artifact, and inspect the rendered result before delivery. Do NOT use for bespoke original web/app UI from scratch (use frontend-design), minimalist art-object posters (use canvas-design), or named game-UI theme skills such as ui-astroon/ui-brawlforge/ui-pixelforge (theme skills take precedence over generic anti-AI aesthetic bans).
 ---
 # 参考驱动的视觉设计与动效
 
 ## 工作原则
 
 用户的明确要求、交付格式和已有素材优先于本技能的默认建议。使用用户当前指定的语言；简体中文任务不混入繁体中文。不要为了展示流程而反复询问或只交付设计方案；当用户要求成品且具备必要能力时，直接制作。
+
+## 路由与优先级边界
+
+本技能聚焦 **品牌参考复用、PPT 幻灯片、带信息层级的商业海报与社媒图、年度回顾、短视频与动效**，与已有视觉技能严格分工：
+
+- **网页 / App UI**：从零原创视觉识别走 `frontend-design`；仅当任务明确要求复用或对标特定品牌设计参考体系时使用本技能。
+- **海报与静态平面**：少字、艺术收藏感、画作导向走 `canvas-design`；带信息密度、强调阅读顺序的商业海报、宣传图与社媒图走本技能。
+- **游戏 UI 主题硬优先级（豁免条款）**：点名或命中专用游戏 UI 主题技能（如 `ui-astroon`、`ui-brawlforge`、`ui-pixelforge` 等）时，主题技能规则的优先级严格高于本技能第 4 节通用禁令。太空、霓虹等题材中的紫蓝渐变、发光描边、胶囊按钮属题材刚需，禁止以“反 AI 审美”为由误杀或擅自替换。
 
 ## 1. 选择参考
 
@@ -35,14 +43,14 @@ description: Reference-driven visual design and motion for websites, app and gam
 
 ## 3. 按媒介执行
 
-- 网页、应用和游戏 UI：优先建立构图、组件一致性、状态和真实交互；检查桌面及移动布局、溢出、可读性、键盘操作与对比度。
-- 海报、社媒图和幻灯片：使用编辑式构图、明确阅读顺序与可读字号；避免所有页面采用相同卡片模板，按内容选择照片、图形或纯文字。
+- 品牌参考复用网页 / 应用 UI：优先建立构图、组件一致性、状态和真实交互；检查桌面及移动布局、溢出、可读性、键盘操作与对比度（从零原创网页 UI 交由 `frontend-design`；专用游戏主题 UI 优先服从对应主题技能）。
+- 商业海报、社媒图和幻灯片（PPT）：使用编辑式构图、明确阅读顺序与可读字号；避免所有页面采用相同卡片模板，按内容选择照片、图形或纯文字（少字艺术收藏海报交由 `canvas-design`）。
 - 视频、年度回顾、动画、动态网页：先读 [动效与年度回顾规范](references/motion-and-recap.md)，确定镜头、叙事、音乐、节拍、缓动和安全区域。视频任务优先交付实际可播放的成片，不以脚本替代成品。网页任务提供可运行的结果。
 - 年度总结：先检索或分析用户授权的真实素材；区分原话、改写和虚构旁白，不将不完整样本冒充全年统计。笑点靠上下文和反差，而非一堆无关 emoji、弹窗或随机转场。
 
 ## 4. 避免模板式 AI 审美
 
-不要默认使用紫蓝科技渐变、发光描边、玻璃拟态、圆角卡片墙、重复胶囊标签、无意义阴影、廉价装饰和大面积空洞口号。只有参考和任务明确需要这些手法时才采用。检查字距、行距、中文字体覆盖、基线和对齐。动效以少量一致的运动机制引导视线；避免无意义震动、高频闪烁和动画堆叠。声音遵守用户指定的风格与授权条件，不能把合成音色冒充真实演奏。
+不要默认使用紫蓝科技渐变、发光描边、玻璃拟态、圆角卡片墙、重复胶囊标签、无意义阴影、廉价装饰和大面积空洞口号。只有参考、题材或专用主题技能（如 `ui-astroon` 等游戏 UI 主题）明确需要这些手法时才采用，且专用主题技能的视觉规范优先于本节默认禁令。检查字距、行距、中文字体覆盖、基线和对齐。动效以少量一致的运动机制引导视线；避免无意义震动、高频闪烁和动画堆叠。声音遵守用户指定的风格与授权条件，不能把合成音色冒充真实演奏。
 
 ## 5. 成品检查与交付
 
